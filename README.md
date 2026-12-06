@@ -1,3 +1,5 @@
+🔗 **Live tool:** https://abcd842323-spec.github.io/routine-chart-maker/
+
 # Free Routine Chart Maker for Kids (12 Languages)
 Free printable morning & bedtime routine chart maker for toddlers — no sign-up, no watermark.
 🌐 12 languages: English, हिन्दी, Español, Français, Deutsch, Português, العربية, 中文, தமிழ், తెలుగు, বাংলা, اردو
